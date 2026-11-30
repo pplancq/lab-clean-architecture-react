@@ -74,7 +74,7 @@
     "@vitejs/plugin-react": "^6.1.2",
     "@vitest/coverage-v8": "^5.0.5",
     "concurrently": "^10.0.7",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "eslint-plugin-prettier": "^5.5.7",
     "fake-indexeddb": "^6.2.8",
     "husky": "^9.1.7",
