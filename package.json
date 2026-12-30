@@ -82,7 +82,7 @@
     "lint-staged": "^17.6.3",
     "monocart-coverage-reports": "^3.3.1",
     "msw": "^3.0.13",
-    "nodemon": "^3.1.14",
+    "nodemon": "^3.1.15",
     "prettier": "^3.10.1",
     "rsbuild-plugin-stylelint": "^1.2.0",
     "stylelint": "^17.16.0",
