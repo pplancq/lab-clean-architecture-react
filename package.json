@@ -61,7 +61,7 @@
     "@pplancq/commitlint-config": "^4.0.13",
     "@pplancq/eslint-config": "^7.1.1",
     "@pplancq/prettier-config": "^5.0.6",
-    "@pplancq/stylelint-config": "^6.1.8",
+    "@pplancq/stylelint-config": "^7.0.1",
     "@rsbuild/core": "^2.3.10",
     "@rsbuild/plugin-eslint": "^2.0.2",
     "@rsbuild/plugin-react": "^2.1.1",
